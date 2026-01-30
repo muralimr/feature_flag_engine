@@ -1,0 +1,52 @@
+
+
+<!-- app/views/feature_flags/show.html.erb -->
+<h2><%= @feature_flag.key %></h2>
+
+<p><%= @feature_flag.description %></p>
+
+<p>
+  Global state:
+  <strong><%= @feature_flag.enabled ? "ENABLED" : "DISABLED" %></strong>
+  |
+  <%= link_to "Edit", edit_feature_flag_path(@feature_flag) %>
+</p>
+
+<hr>
+
+<h3>Overrides</h3>
+
+<% if @feature_flag.feature_overrides.any? %>
+  <table>
+    <tr>
+      <th>Type</th>
+      <th>Key</th>
+      <th>State</th>
+      <th></th>
+    </tr>
+
+    <% @feature_flag.feature_overrides.each do |override| %>
+      <tr>
+        <td><%= override.override_type %></td>
+        <td><%= override.override_key %></td>
+        <td><%= override.enabled ? "ENABLED" : "DISABLED" %></td>
+        <td>
+          <%= link_to "Remove",
+              feature_flag_feature_override_path(@feature_flag, override),
+              method: :delete,
+              data: { confirm: "Remove this override?" } %>
+        </td>
+      </tr>
+    <% end %>
+  </table>
+<% else %>
+  <p>No overrides defined.</p>
+<% end %>
+
+<hr>
+
+<%= render "feature_overrides/form" %>
+
+<br>
+<%= link_to "Back", feature_flags_path %>
+

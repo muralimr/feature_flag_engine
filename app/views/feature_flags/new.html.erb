@@ -1,0 +1,30 @@
+<!-- app/views/feature_flags/new.html.erb -->
+<h1>Create Feature Flag</h1>
+
+<%= form_with model: @feature_flag, local: true do |f| %>
+  <div>
+    <%= f.label :key, "Feature Key" %><br>
+    <%= f.text_field :key, placeholder: "e.g. new_checkout" %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= f.label :description %><br>
+    <%= f.text_area :description, rows: 3 %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= f.label :enabled, "Global State" %><br>
+    <%= f.select :enabled, [["Disabled", false], ["Enabled", true]] %>
+  </div>
+
+  <br>
+
+  <%= f.submit "Create Feature Flag" %>
+<% end %>
+
+<br>
+<%= link_to "Back", feature_flags_path %>

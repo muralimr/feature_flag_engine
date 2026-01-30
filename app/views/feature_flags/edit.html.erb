@@ -1,0 +1,28 @@
+<!-- app/views/feature_flags/edit.html.erb -->
+<h1>Edit Feature Flag</h1>
+
+<%= form_with model: @feature_flag, local: true do |f| %>
+  <p>
+    <strong>Key:</strong>
+    <%= @feature_flag.key %>
+  </p>
+
+  <div>
+    <%= f.label :description %><br>
+    <%= f.text_area :description, rows: 3 %>
+  </div>
+
+  <br>
+
+  <div>
+    <%= f.label :enabled, "Global State" %><br>
+    <%= f.select :enabled, [["Disabled", false], ["Enabled", true]] %>
+  </div>
+
+  <br>
+
+  <%= f.submit "Update Feature Flag" %>
+<% end %>
+
+<br>
+<%= link_to "Back", feature_flag_path(@feature_flag) %>

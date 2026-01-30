@@ -1,0 +1,29 @@
+<!-- app/views/feature_overrides/_form.html.erb -->
+<h4>Add Override</h4>
+
+<%= form_with url: feature_flag_feature_overrides_path(@feature_flag), local: true do %>
+  <div>
+    <label>Override Type</label><br>
+    <%= select_tag :override_type,
+      options_for_select([["User", "user"], ["Group", "group"]]) %>
+  </div>
+
+  <br>
+
+  <div>
+    <label>User ID / Group ID</label><br>
+    <%= text_field_tag :override_key, nil, placeholder: "e.g. 42 or admins" %>
+  </div>
+
+  <br>
+
+  <div>
+    <label>State</label><br>
+    <%= select_tag :enabled,
+      options_for_select([["Enabled", true], ["Disabled", false]]) %>
+  </div>
+
+  <br>
+
+  <%= submit_tag "Add Override" %>
+<% end %>

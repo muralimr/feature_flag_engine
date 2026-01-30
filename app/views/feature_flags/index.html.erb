@@ -1,0 +1,19 @@
+<%# 
+<p>Find me in app/views/feature_flags/index.html.erb</p>
+ %>
+
+<h1>Feature Flags</h1>
+
+
+<%= link_to "Create Feature Flag", new_feature_flag_path,
+            style: "font-weight: bold;" %>
+
+
+<ul>
+  <% @feature_flags.each do |flag| %>
+    <li>
+      <%= link_to flag.key, flag %> —
+      <strong><%= flag.enabled ? "ON" : "OFF" %></strong>
+    </li>
+  <% end %>
+</ul>

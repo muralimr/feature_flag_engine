@@ -1,0 +1,290 @@
+{
+  "RSpec": {
+    "coverage": {
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/helpers/application_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/helpers/feature_flags_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/helpers/feature_overrides_helper.rb": {
+        "lines": [
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/services/feature_flags.rb": {
+        "lines": [
+          1,
+          1,
+          0,
+          0,
+          null,
+          0,
+          null,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/services/feature_flags/evaluator.rb": {
+        "lines": [
+          null,
+          1,
+          1,
+          1,
+          32,
+          32,
+          null,
+          null,
+          1,
+          32,
+          null,
+          null,
+          1,
+          null,
+          1,
+          32,
+          null,
+          16,
+          null,
+          null,
+          1,
+          24,
+          11,
+          11,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1,
+          27,
+          null,
+          null,
+          null,
+          27,
+          null,
+          null,
+          1,
+          20,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/models/feature_flag.rb": {
+        "lines": [
+          null,
+          1,
+          1,
+          null,
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/models/application_record.rb": {
+        "lines": [
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/models/feature_override.rb": {
+        "lines": [
+          null,
+          1,
+          1,
+          null,
+          1,
+          null,
+          1,
+          1,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/services/feature_flags/context.rb": {
+        "lines": [
+          null,
+          1,
+          1,
+          1,
+          null,
+          1,
+          29,
+          29,
+          null,
+          null,
+          null
+        ]
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/controllers/application_controller.rb": {
+        "lines": [
+          0,
+          null,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/controllers/feature_flags_controller.rb": {
+        "lines": [
+          null,
+          0,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/controllers/feature_overrides_controller.rb": {
+        "lines": [
+          null,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/jobs/application_job.rb": {
+        "lines": [
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/mailers/application_mailer.rb": {
+        "lines": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/services/feature_flag_service.rb": {
+        "lines": [
+          null,
+          0,
+          0,
+          null,
+          0,
+          0,
+          0,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null,
+          null,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      },
+      "/Users/muralitharanmurugan/Documents/experiments/2026/feature_flag_engine/app/services/feature_flags/repository.rb": {
+        "lines": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "branches": {}
+      }
+    },
+    "timestamp": 1769755242
+  }
+}
